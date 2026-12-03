@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Spin the Nechako White Sturgeon Wheel of Life.">
+  <title>Nechako White Sturgeon — Wheel of Life</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="intro">
+      <p class="intro-label">Nechako White Sturgeon Recovery Initiative</p>
+      <h1>Wheel of Life</h1>
+      <p class="intro-copy">
+        Spin the wheel to explore the stages in a sturgeon's life and some of
+        the conditions that can affect its survival.
+      </p>
+    </header>
+
+    <section class="game" aria-labelledby="wheel-heading">
+      <h2 id="wheel-heading" class="visually-hidden">Interactive Wheel of Life</h2>
+
+      <div class="wheel-stage">
+        <div class="wheel-frame" id="wheelFrame">
+          <img
+            id="wheelImage"
+            class="wheel-image"
+            src="assets/sturgeon-wheel.webp"
+            alt="Original Nechako White Sturgeon Wheel of Life artwork, showing coloured life-stage segments and YOU LIVE or YOU DIE outcomes."
+            draggable="false"
+          >
+        </div>
+        <div class="pointer" aria-hidden="true">
+          <span class="pointer-tip"></span>
+          <span class="pointer-stem"></span>
+        </div>
+        <div class="hub" aria-hidden="true"></div>
+      </div>
+
+      <p class="wheel-hint">The pointer at the top determines your result.</p>
+
+      <div class="controls">
+        <button id="spinButton" class="spin-button" type="button">
+          <span class="button-label">Spin the wheel</span>
+        </button>
+        <button id="resetButton" class="reset-button" type="button" hidden>
+          Reset
+        </button>
+      </div>
+
+      <p id="status" class="status" role="status" aria-live="polite">
+        Ready? Select “Spin the wheel” to begin.
+      </p>
+    </section>
+
+  <!--for the resultPanel - which shows the results of the wheel spin. Will need to add styling to improve result displayed. -->
+  <section id="resultPanel" class="result-panel" hidden>
+
+  <h2>Your Wheel of Life Result</h2>
+
+    <div id="resultContent" class="result-content">
+
+      <h3 id="resultOutcome"></h3>
+
+      <p id="resultLifeStage"></p>
+
+      <p id="resultText"></p>
+
+    </div>
+
+    </section> <!--end of result-panel-->
+
+    <section class="instructions" aria-labelledby="instructions-heading">
+      <h2 id="instructions-heading">How to play</h2>
+      <ol>
+        <li>Select <strong>Spin the wheel</strong>.</li>
+        <li>Watch the wheel rotate and slow to a stop.</li>
+        <li>Look at the segment directly beneath the pointer at the top.</li>
+        <li>Read the <strong>YOU LIVE</strong> or <strong>YOU DIE</strong> outcome
+          and the life-stage information printed in that segment.</li>
+        <li>Spin again to explore another possible outcome.</li>
+      </ol>
+      <p class="note">
+        Each spin is random. Any segment can be selected again, so getting the
+        same result more than once is possible.
+      </p>
+    </section>
+
+    <footer class="footer">
+      <p>Nechako White Sturgeon Wheel of Life</p> <!--insert the copyright and my logo still here-->
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

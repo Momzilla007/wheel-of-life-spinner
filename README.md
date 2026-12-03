@@ -55,4 +55,5 @@ The wheel image was rendered from the one-page PDF supplied for this project
 by Michelle Roberge. The source PDF is included in this folder. 
 The printed artwork itself is not edited; the game instructions on the webpage
 are separate from the original wheel artwork.
+
 # wheel-of-life-spinner
